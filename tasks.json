@@ -1,0 +1,39 @@
+[
+  {
+    "type": "task",
+    "title": "Python-ის გამეორება",
+    "description": "კლასებზე და property-ზე ვარჯიში",
+    "deadline": "2026-11-25",
+    "priority": "მაღალი",
+    "project": "სწავლა",
+    "status": "მიმდინარე"
+  },
+  {
+    "type": "task",
+    "title": "JSON-ის გამეორება",
+    "description": "ფაილში შენახვა და წაკითხვა",
+    "deadline": "2026-11-20",
+    "priority": "საშუალო",
+    "project": "სწავლა",
+    "status": "დასრულებული"
+  },
+  {
+    "type": "work",
+    "title": "პროექტის GitHub-ზე ატვირთვა",
+    "description": "README-ის დაწერა და ატვირთვა",
+    "deadline": "2026-12-10",
+    "priority": "მაღალი",
+    "project": "შუალედური",
+    "status": "ახალი",
+    "assignee": "ბექა"
+  },
+  {
+    "type": "task",
+    "title": "სავარჯიშო დარბაზში",
+    "description": "კვირაში სამჯერ",
+    "deadline": "2026-12-31",
+    "priority": "დაბალი",
+    "project": "ზოგადი",
+    "status": "ახალი"
+  }
+]
